@@ -52,7 +52,7 @@
 
 ### Updating Products
 * As a logged in user, I want to be able to edit my product by clicking an Edit button with the product on my products page
-  * When I'm on the `/products/:productId/edit` page:
+  * When I'm on the `/products/myProducts` page:
     * I can click 'Edit' to make permanent changes to products I created
 
 ### Deleting Products
@@ -74,8 +74,8 @@
   * When I'm on the `/cart` page _or_ `products/:productId` modal:
     * I can modify the quantity of the products
 
-### Delete Cart products  
+### Deleting Cart products  
 * As a logged in _or_ logged out user, I can delete a product in the Cart 
   * When I'm on the `/cart` page _or_ `products/:productId` modal:
-    * I can remove the product from the Cart
+    * I can remove the product from the Cart modal
 
