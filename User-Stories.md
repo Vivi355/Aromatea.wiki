@@ -81,3 +81,38 @@
 
 # Future Implementations
 
+## 3. Reviews
+
+### Create Reviews
+* As a logged in user, I want to be able to post new reviews
+  * When I'm on the `/products/:productId` page:
+    * I should be able to click on the 'new review' button
+    * I can create and submit a new review on the product detail page
+  
+### Viewing reviews
+* As a logged in _or_ logged out user, I want to be able to view all reviews under the product on product detail page
+  * When I'm on the `/products/:productId` page:
+    * I should be able to view the reviews from newest to oldest
+
+### Updating Reviews
+* As a logged in user, I want to be able to edit my review by clicking an Edit button associated with the review
+  * When I'm on the `/products/:productId` page:
+    * I can click 'Edit' button to make permanent changes to reviews that I have posted
+    
+### Deleting Reviews
+* As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the review
+  * When I'm on the `/products/:productId` page:
+    * I can click 'Delete' button to permanently delete a Review I have posted
+
+## 4. Wishlist
+
+* Logged in user can add and remove a product from wishlist/buy it later list
+
+# Bonus Features
+
+## 5. AWS Implementation
+* When submitting create product form, logged in users can upload image files of approved file extensions
+
+## 6. Search
+* Logged in _or_ logged out users can search products 
+
