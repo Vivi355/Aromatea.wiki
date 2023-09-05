@@ -38,7 +38,7 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## Products
+## 1. Products
 
 ### Create Product
 * As a logged in user, I want to be able to create a new product
@@ -60,7 +60,7 @@
   * When I'm on the `/products/myProducts` page:
     * I can click 'Delete' to permanently delete a product I have created.
 
-## Cart
+## 2. Cart
 
 ### Add product to the Cart
 * As a logged in _or_ logged out user, I want to be able to view all products in the Cart
@@ -78,4 +78,6 @@
 * As a logged in _or_ logged out user, I can delete a product in the Cart 
   * When I'm on the `/cart` page _or_ `products/:productId` modal:
     * I can remove the product from the Cart modal
+
+# Future Implementations
 
